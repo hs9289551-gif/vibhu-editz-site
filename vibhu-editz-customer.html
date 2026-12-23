@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>VIBHU EDITZ</title>
+<meta name="claude:search" content="VIBHU EDITZ is a video editing studio website with an animated intro, service and package list, booking form that orders through WhatsApp or Instagram, and theme color controls.">
+<meta name="description" content="VIBHU EDITZ: your vision, our creative editing. Book video editing, animation and design.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);--a:#14a88f;--bg:#07060c;--ink:#f4f2fa;--mute:#a7a3b8;--glass:#ffffff0d;--line:#ffffff1f}
+:root[data-mode=light]{--bg:#f7f6fb;--ink:#14121c;--mute:#5a566b;--glass:#ffffffcc;--line:#00000018}
+*{box-sizing:inherit;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{background:radial-gradient(70% 45% at 50% 0,color-mix(in srgb,var(--a) 30%,transparent),transparent) var(--bg);color:var(--ink);font:400 16px/1.6 Sora,system-ui,sans-serif;transition:background-color .4s}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;display:flex;gap:16px;overflow-x:auto;padding:14px 18px;background:var(--bg);border-bottom:1px solid var(--line);white-space:nowrap}
+nav a{color:var(--ink);text-decoration:none;font-size:.85rem}
+main,footer{max-width:960px;margin:auto;padding:0 18px}
+section{padding-top:56px}
+h1,h2{line-height:1.15;text-align:center}
+h1{font-size:clamp(2rem,8vw,4rem);font-weight:800}
+h2{margin-bottom:20px}
+.hero{text-align:center;padding:80px 0 20px}
+p{color:var(--mute)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
+.card,form{background:var(--glass);border:1px solid var(--line);border-radius:18px;padding:18px;backdrop-filter:blur(12px)}
+.card{transition:.3s}.card:hover{border-color:var(--a);transform:translateY(-4px);box-shadow:0 10px 34px color-mix(in srgb,var(--a) 30%,transparent)}
+h3{font-size:1rem}
+button,.btn{display:inline-block;border:0;border-radius:30px;padding:11px 20px;margin:12px 4px 0 0;background:var(--a);color:#fff;font:600 .9rem Sora,sans-serif;text-decoration:none;text-shadow:0 1px 3px #0009;cursor:pointer}
+label{display:block;margin-top:12px;font-size:.85rem}
+input,select,textarea{width:100%;margin-top:4px;padding:12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:inherit}
+.dots{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;align-items:center}
+.dots button{width:34px;height:34px;padding:0;margin:0}
+.dots input{width:44px;height:36px;padding:2px;margin:0}
+footer{padding-block:50px 30px;text-align:center}
+#intro{position:fixed;inset:0;z-index:20;background:#05040a;display:grid;place-content:center;text-align:center;animation:out .6s 3.2s forwards}
+#intro b{font-size:clamp(2rem,10vw,5rem);font-weight:800;background:linear-gradient(100deg,#555 30%,#fff 45%,var(--a) 55%,#555 70%) 100%/300%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 2.4s ease forwards,rise 1.6s ease;filter:drop-shadow(0 0 24px var(--a))}
+#intro i{position:absolute;bottom:-10px;width:4px;height:4px;border-radius:9px;background:var(--a);animation:fly 3s linear infinite}
+@keyframes shine{to{background-position:0}}
+@keyframes rise{from{transform:perspective(600px) rotateX(70deg) scale(.6);opacity:0}}
+@keyframes fly{to{transform:translateY(-105vh);opacity:0}}
+@keyframes out{to{opacity:0;visibility:hidden}}
+
+:root:not([data-mode=light]){--bg:#0c111b;--glass:#131a27;--line:#263149}
+body{background:var(--bg);padding-left:210px;padding-bottom:50px}
+nav{position:fixed;top:0;bottom:0;left:0;width:210px;flex-direction:column;padding:22px 14px;overflow-y:auto;border-right:1px solid var(--line)}
+nav a{padding:6px 10px;border-left:3px solid transparent}nav a:first-child{font-weight:800;color:#f97316}nav a:hover{border-color:#34d399;background:var(--glass)}
+h2::after{content:"";display:block;width:80px;height:4px;margin:6px auto 0;background:linear-gradient(90deg,#38bdf8,#34d399,#f97316)}
+.card:nth-child(odd){background:linear-gradient(160deg,color-mix(in srgb,#3b82f6 18%,var(--glass)),var(--glass))}
+.card:nth-child(even){background:linear-gradient(160deg,color-mix(in srgb,#34d399 16%,var(--glass)),var(--glass))}
+.made{position:fixed;right:10px;bottom:10px;z-index:6;background:var(--bg);border:1px solid #2dd4bf;border-radius:20px;padding:5px 14px;font-size:.75rem}
+@media(max-width:700px){body{padding-left:118px}nav{width:118px;padding:14px 6px}nav a{font-size:.72rem;white-space:normal}main,footer{padding-inline:10px}.grid{grid-template-columns:1fr}h1{font-size:1.6rem}#intro b{font-size:9vw}}
+</style>
+</head>
+<body>
+<div id="intro" aria-hidden="true"><b>VIBHU EDITZ</b></div>
+<nav><a href="#home">VIBHU EDITZ</a><a href="#services">Services</a><a href="#pricing">Pricing</a><a href="#why">Why us</a><a href="#booking">Booking</a><a href="#contact">Contact</a><a href="#theme">Colors</a></nav>
+<main>
+<div class="hero" id="home">
+<h1>YOUR VISION, OUR CREATIVE EDITING.</h1>
+<p>Welcome to VIBHU EDITZ. We turn your raw clips into videos worth watching again.</p>
+<a class="btn" href="#booking">Book an edit</a>
+<a class="btn" data-ig>Follow on Instagram</a>
+</div>
+<section id="services"><h2>Our services</h2><div class="grid" id="cards"></div></section>
+<section id="pricing"><h2>Our pricing</h2><div class="grid" id="packs"></div></section>
+<section id="why"><h2>Why choose us</h2><div class="grid">
+<div class="card"><h3>Made for your brief</h3><p>Share your style and instructions with every order.</p></div>
+<div class="card"><h3>Direct contact</h3><p>Talk to us on WhatsApp or Instagram.</p></div>
+<div class="card"><h3>Your dates</h3><p>Choose your booking and delivery dates.</p></div>
+</div></section>
+<section id="booking"><h2>Customer booking</h2>
+<form id="f">
+<label>Your name<input id="cname" required></label>
+<label>Mobile number<input id="mobile" type="tel" required></label>
+<label>Client ka address (Google Maps ke liye)<textarea id="addr" rows="2" required></textarea></label>
+<label>Editing category<select id="service" required><option value="">Select a service</option></select></label>
+<label>Package<select id="pack" required><option value="">Select a package</option></select></label>
+<label>Video duration<select id="duration" required><option value="">Select duration</option><option>Up to 1 minute</option><option>1 to 5 minutes</option><option>5 to 15 minutes</option><option>Over 15 minutes</option><option>Not a video</option></select></label>
+<label>Booking date<input id="date" type="date" required></label>
+<label>Booking time<input id="time" type="time" required></label>
+<label>Delivery date<input id="delivery" type="date" required></label>
+<label>Special instructions<textarea id="note" rows="3"></textarea></label>
+<p>Attach reference photos or videos in the chat after sending your order.</p>
+<button>Confirm order</button>
+<div id="done" hidden role="status"><p>Your order message is ready. It is sent only when you send it in the chat.</p>
+<div id="pay"></div>
+<a class="btn" id="wa" target="_blank" rel="noopener">Order through WhatsApp</a>
+<a class="btn" data-ig>Contact through Instagram</a></div>
+</form></section>
+<section id="contact" style="text-align:center"><h2>Contact and support</h2>
+<a class="btn" href="https://wa.me/918319586148" target="_blank" rel="noopener">WhatsApp +91 8319586148</a>
+<a class="btn" data-ig>Instagram</a></section>
+<section id="theme" style="text-align:center"><h2>Choose your colors</h2>
+<div class="dots" id="dots"><input type="color" id="custom" aria-label="Custom color"></div>
+<button id="mode" type="button">Dark / Light</button></section>
+</main>
+<footer><p>VIBHU EDITZ. Your vision, our creative editing.</p><a class="btn" href="#home">Back to top</a></footer>
+<div class="made">Made by Vibhu Edit</div>
+<script>
+const $=id=>document.getElementById(id),WA='918319586148';
+const IG='https://www.instagram.com/_vibhu_editz._01?fqnt=MXJsYWNqcXY3enVnNg==';
+// Apne rate yahan badlein (₹ mein). Ye sirf number badlein.
+const RATES={'YouTube Video Editing':700,'YouTube Shorts Editing':700,'Instagram Reels Editing':700,'2D Animation':1200,'3D Animation':1200,'Gaming Video Editing':800,'Cinematic Video Editing':1200,'Birthday Video Editing':700,'Wedding Video Editing':1200,'Haldi Ceremony Editing':900,'Mehndi Ceremony Editing':900,'Logo Animation':800,'Thumbnail Designing':700,'Intro and Outro Editing':700,'Social Media Promotional Videos':800};
+const PACK_PRICES={};
+document.querySelectorAll('[data-ig]').forEach(a=>{a.href=IG;a.target='_blank';a.rel='noopener'});
+[['YouTube Video Editing','Clean cuts, sound and titles for long videos.'],['YouTube Shorts Editing','Fast vertical edits with captions.'],['Instagram Reels Editing','Beat-matched reels with smooth transitions.'],['2D Animation','Animated characters and explainers.'],['3D Animation','3D scenes, objects and motion.'],['Gaming Video Editing','Highlights, effects and memes.'],['Cinematic Video Editing','Film-style color and pacing.'],['Birthday Video Editing','Photos and clips set to music.'],['Wedding Video Editing','Your wedding story in one film.'],['Haldi Ceremony Editing','Bright, lively Haldi highlights.'],['Mehndi Ceremony Editing','Details and celebrations of Mehndi.'],['Logo Animation','Bring your logo to life.'],['Thumbnail Designing','Clear, bold thumbnails.'],['Intro and Outro Editing','Openers and end screens for your channel.'],['Social Media Promotional Videos','Short videos to promote your business.']].forEach(([n,d])=>{
+ $('service').add(new Option(n));
+ const c=document.createElement('div');c.className='card';
+ c.innerHTML=`<h3>${n}</h3><p>${d}</p><b>₹${RATES[n]}</b><br><button>Order now</button>`;
+ c.querySelector('button').onclick=()=>{$('service').value=n;$('booking').scrollIntoView()};
+ $('cards').append(c);
+});
+['Basic','Standard','Premium'].forEach(n=>{
+ $('pack').add(new Option(n));
+ const c=document.createElement('div');c.className='card';
+ c.innerHTML=`<h3>${n}</h3><p>${PACK_PRICES[n]||'Price on request'}</p><button>Order now</button>`;
+ c.querySelector('button').onclick=()=>{$('pack').value=n;$('booking').scrollIntoView()};
+ $('packs').append(c);
+});
+const now=new Date(),today=new Date(now-now.getTimezoneOffset()*60000).toISOString().slice(0,10);
+$('date').min=$('delivery').min=today;
+$('date').onchange=()=>$('delivery').min=$('date').value||today;
+$('f').oninput=()=>$('done').hidden=true;
+$('f').onsubmit=e=>{
+ e.preventDefault();
+ const t=['Hello VIBHU EDITZ, I want to place an order.',...[['Service','service'],['Package','pack'],['Duration','duration'],['Booking date','date'],['Booking time','time'],['Delivery date','delivery'],['Instructions','note']].map(([l,i])=>l+': '+($(i).value||'None'))].join('\n');
+ const amt=RATES[$('service').value]||0,adv=Math.round(amt/2);
+ const o={id:Date.now()+'-'+Math.random().toString(36).slice(2,6),n:$('cname').value,m:$('mobile').value,a:$('addr').value,amt,d:$('delivery').value,note:$('note').value,items:[{p:$('service').value,q:$('pack').value,u:'('+$('duration').value+', booking '+$('date').value+' '+$('time').value+')'}]};
+ $('wa').href=`https://wa.me/${WA}?text=${encodeURIComponent(t+'\nName: '+o.n+'\nMobile: '+o.m+'\nAddress: '+o.a+'\nMaps: https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(o.a)+'\nAdvance (50%): ₹'+adv+'\n\nDATA:'+JSON.stringify(o))}`;
+ $('done').hidden=false;
+const upi=`upi://pay?pa=9584691116@naviaxis&pn=${encodeURIComponent('Vibhu Editz')}&am=${adv}&cu=INR&tn=${encodeURIComponent($('service').value)}`;
+$('pay').innerHTML=`<p><b>Total: ₹${amt}</b> &nbsp; Abhi 50% advance: <b>₹${adv}</b></p><img alt="UPI QR" width="200" height="200" src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=${encodeURIComponent(upi)}"><p>QR scan karke ya niche button se advance bhejein. Baaki 50% video milne par.</p><a class="btn" href="${upi}">UPI app mein pay karein</a>`;
+};
+function save(k,v){try{localStorage.setItem(k,v)}catch(e){}}
+function load(k){try{return localStorage.getItem(k)}catch(e){}}
+const root=document.documentElement;
+function color(v){root.style.setProperty('--a',v);$('custom').value=v;save('a2',v)}
+Object.entries({Teal:'#14a88f',Purple:'#14a88f',Blue:'#2563eb',Red:'#dc2626',Green:'#15803d',Gold:'#a87912',Pink:'#db2777',Cyan:'#0891b2',Orange:'#ea580c'}).forEach(([n,v])=>{
+ const b=document.createElement('button');b.type='button';b.style.background=v;b.title=n;b.setAttribute('aria-label',n);b.onclick=()=>color(v);
+ $('dots').insertBefore(b,$('custom'));
+});
+$('custom').oninput=e=>color(e.target.value);
+color(load('a2')||'#14a88f');
+root.dataset.mode=load('m')||'dark';
+$('mode').onclick=()=>{root.dataset.mode=root.dataset.mode==='dark'?'light':'dark';save('m',root.dataset.mode)};
+for(let i=0;i<30;i++){const p=document.createElement('i');p.style.left=Math.random()*100+'vw';p.style.animationDelay=-Math.random()*3+'s';$('intro').append(p)}
+</script>
+</body>
+</html>
